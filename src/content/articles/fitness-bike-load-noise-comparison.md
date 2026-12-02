@@ -109,7 +109,7 @@ flow:
     q1: { q: "使うたびに片付けたい（折りたたみ式がいい）？", yes: r_fold, no: q2 }
     q2: { q: "背もたれに寄りかかり、座ったまま漕ぎたい？", yes: r_s08, no: q3 }
     q3: { q: "負荷を細かく変えたい（前傾姿勢のスピンバイクでもよい）？", yes: r_st128, no: r_alinco }
-    r_fold: { result: "STEADY ST102 / ALINCO AFBX4123", product: [1, 2], text: "折りたたむと奥行き約44cm（ST102）・42.5cm（AFBX4123）。最大使用者体重は100kg・90kgです。" }
+    r_fold: { result: "STEADY ST102 / ALINCO AFBX4123", product: [1, 2], text: "折りたたむと奥行き約44cm（ST102）・42.5cm（AFBX4123）。最大使用者体重は100kg（ST102は説明文では約120kg）・90kgです。" }
     r_s08: { result: "MERACH S08", product: 5, text: "背もたれ付きのリカンベント型。設置面積は約0.88㎡と6機種で最大なので、置き場所を先に測ってください。" }
     r_st128: { result: "STEADY ST128", product: 4, text: "マグネット式のスピンバイクで、最大使用者体重120kg。本体25kgで折りたためません。" }
     r_alinco: { result: "ALINCO AFB4024 / AFB5219", product: [3, 6], text: "どちらも耐荷重120kgの据え置き型。AFB5219は30.5kgと重く、漕いでいるときに安定しやすい。" }
@@ -191,7 +191,7 @@ STEADY は ST102 で「40dB以下」、ST128 で「30dB台」と販売ページ�
 
 | 機種 | 使用時サイズ（幅×奥行き） | 設置面積 | 折りたたみ時 | 本体重量 | 最大使用者体重 |
 |---|---|---|---|---|---|
-| STEADY ST102 | 42×84cm | 約0.35㎡ | 奥行き約44cm | 14kg | 100kg |
+| STEADY ST102 | 42×84cm | 約0.35㎡ | 約W42×D44×H130cm | 14kg | 100kg（説明文では約120kg） |
 | ALINCO AFB4024 | 50.5×78.5cm | 約0.40㎡ | 折りたたみなし | 15.5kg | 120kg |
 | ALINCO AFBX4123 | 46×91cm | 約0.42㎡ | 46×42.5cm・高さ140cm（約0.20㎡） | 約14kg | 90kg |
 | ALINCO AFB5219 | 50×94cm | 約0.47㎡ | 折りたたみなし | 30.5kg | 120kg |
