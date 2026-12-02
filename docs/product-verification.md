@@ -155,3 +155,25 @@
 
 - 価格変動: ALINCO AFW5025AC のアイボリーは ¥25,420、検索結果では別カラーが ¥42,330 と表示されることがある。ALINCO AFR3026AK は検索結果で ¥50,990 表示の別ASINもあるが、記事の B0FDQKTWB8 は ¥42,490。
 - STEADY ST128・ALINCO AFW5025AC は親ASIN（サイズ・色の選択式）で在庫表示要素が取れない状態に変わっていた。厳格に運用する場合は子ASINへの差し替えを検討。
+
+## 追加分（2026-12-02 確認）ウォーキングマシン6km/h・電気代・置き場所の3記事
+
+- 確認日: 2026-12-02（アプリ内ブラウザの専用タブで https://www.amazon.co.jp/dp/<ASIN> を開き、`#productTitle`・価格・`#availability`・登録情報を読んだ）。判定基準は、(a) タイトルにメーカー名と型番がある、または (b) タイトルにメーカー名があり登録情報の型番が一致し在庫がある。満たさないものは search。
+- 記事: walking-machine-6kmh-comparison / treadmill-electricity-cost-by-model / treadmill-placement-space-measuring
+
+| 商品名 | 結果 | ASIN | 価格（表示） | 根拠 |
+|---|---|---|---|---|
+| ALINCO ウォーキングマシン AF3716JK | 確認済み | B0BKPC7LW8 | ¥44,800 | タイトル「アルインコ(ALINCO) ウォーキングマシン…AF3716JK…」、「通常3～4日以内に発送します」。説明に品番 AF3716JK・消費電力130W・0.8～6.0km/h・使用制限体重90kg。登録情報の寸法 131×69×115.5cm、37kg |
+| WalkingPad S1 | 確認済み | B098SHHY2K | ¥66,310 | タイトル「…WalkingPad S1…」、在庫あり |
+| WalkingPad Z1 | 確認済み | B0GGMTP8WN | ¥49,800 | タイトル「Walkingpad Z1/Z3 Hybrid【日本正規代理店】…」、在庫あり。A+コンテンツに使用時 142.5×56×10.6cm・走行面121×40cm、比較表の耐荷重110kg・本体23kg |
+| アイリスプラザ ウォーキングマシン VIR-005TK | 確認済み | B0FT2WVSJT | ¥19,800 | タイトル「アイリスプラザ ウォーキングマシン…VIR-005TK」、在庫あり |
+| ALINCO ウォーキングマシン AFW5025AC | search | — | ¥25,420 | B0F6YCLJB4 / B0F6YDY7WM。タイトルに型番なし、今回は登録情報にも型番が見当たらず、在庫表示要素なし（カートボタンのみ）。2026-11-30 に「型番は登録情報」で確認済みとしたが、本日の基準では満たさないため search |
+| ALINCO ランニングマシン AFR3026AK | search | — | ¥42,490 | B0FDQKTWB8。タイトルに型番なし、登録情報・本文に AFR3026 の表記なし、在庫表示要素なし。2026-11-30 の確認済み判定は本日の基準では満たさないため search（寸法・消費電力320Wは仕様欄の記載） |
+| ALINCO ウォーキングマシン AFW4925W | search | — | ¥49,130 | B0FPX6RPBK。ページ title タグには AFW4925W があるが #productTitle は「自走式…電源不要…マグネティックウォーカー」で、仕様欄は消費電力320W（電源要）と食い違い、登録情報に型番なし。出品内の記載が一致しないため search |
+| ALINCO AFW5025AK + マットのセット品 | 不採用 | — | ¥32,394 | B0FNWBMRX1。マット同梱のセット品で、登録情報の寸法・重量がマットの値 |
+
+### メモ（この追加分）
+
+- 今回の基準では、ALINCO AFW5025AC・AFR3026AK は search とした。既存の3記事（treadmill-mansion-comparison・running-pad-handleless-storage・treadmill-vs-fitness-bike-mansion）は 2026-11-30 の判定のままでASINを記載している。今回の記事とは判定が食い違うため、社長が方針（親ASINのままでよいか）を決めること。
+- マット（ALINCO EXP150 B0007TT7I0 ¥5,980・STEADY ST137-76 B09B6WZ4FB ¥2,960・BARWING BW-SRM16 用マット B0B76QW46C ¥4,780）は今回も在庫あり・登録情報どおりを確認したが、今回の3記事には使っていない。
+- ASIN 外の確認: ALINCO のAmazon商品ページで Amazon アソシエイトのカテゴリ販売手数料率が「スポーツ用品 4.00%」と表示された（AF3716JK）。
