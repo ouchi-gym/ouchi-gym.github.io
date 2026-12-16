@@ -3,7 +3,7 @@ title: フィットネスバイクの床の傷対策｜脚・キャスターの�
 slug: fitness-bike-floor-scratch-mat-size
 description: フィットネスバイクで床に傷やへこみが付く原因を、脚・キャスター・水平アジャスターの接地の形から整理。本体重量と最大使用者体重の合計、接地面積から見る荷重のかかり方、機種別に必要なマットのサイズの計算式をまとめました。
 date: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-16
 priceCheckedOn: "2026年12月3日"
 category: setup-noise
 type: guide
@@ -66,6 +66,13 @@ flow:
     r_small: { result: "STEADY ST137-76 など小型のマット", product: 1, text: "115×76cm・厚さ約6mm。使用時 52×94cm 以下のバイクなら必要サイズを満たします。" }
     r_large: { result: "ALINCO EXP150 など大きめのマット", product: 2, text: "幅90×奥行150cm・厚さ9mm。必要サイズが 62×120cm の ST128 や 75×145cm の MERACH S08 まで満たします。" }
   note: "※必要サイズは当サイトの目安（前後左右に5cm以上の余裕）で、メーカーの指定ではありません。"
+quickPicks:
+  - label: "小さめのバイクに"
+    product: 1
+    reason: "使用時の幅・奥行きが52×94cm以下のバイク（ST102・AFBX4123・AFB4024・AFB5219）の必要サイズを満たす"
+  - label: "大きめのバイクにも"
+    product: 2
+    reason: "幅90×奥行150cmで、この記事の6機種すべての必要サイズを満たす"
 ---
 
 ## はじめに：この記事で分かること
@@ -82,6 +89,8 @@ flow:
 :::note
 数値はメーカー・販売ページの公開値と、そこからの編集部の計算で、当サイトが測定したものではありません。マットを敷けば床が傷まない、という保証にはなりません。賃貸の原状回復の考え方は、[賃貸での原状回復と管理規約の記事](/articles/rental-fitness-machine-restoration-rules-check/)にまとめています。
 :::
+
+<!-- QUICKPICKS -->
 
 ## 床の傷の種類と、バイクの接地の形
 
