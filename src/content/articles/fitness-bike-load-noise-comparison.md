@@ -230,7 +230,7 @@ ALINCO の3機種（AFBX4123・AFB4024・AFB5219）は、メーターの電源�
 
 ## 各製品の詳しい解説
 
-用途別に整理すると、折りたためることを最優先するなら STEADY ST102 と ALINCO AFBX4123、置きっぱなしにして家族で使うなら耐荷重120kgの ALINCO AFB4024 か AFB5219、負荷を細かく変えたいならスピンバイクの STEADY ST128、背もたれ付きで座って漕ぎたいなら MERACH S08 が候補になります。
+用途別に整理すると、折りたためることを最優先するなら STEADY ST102 と ALINCO AFBX4123、置きっぱなしにして家族で使うなら耐荷重120kgの ALINCO AFB4024 か AFB5219、負荷を細かく変えたいならスピンバイクの STEADY ST128、背もたれ付きで座って漕ぎたいなら MERACH S08 が候補になります。スピンバイクだけで比べたい場合は[スピンバイクおすすめ比較](/articles/spin-bike-mansion-comparison/)をご覧ください。
 
 <!-- PRODUCTS -->
 
