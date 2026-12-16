@@ -232,3 +232,9 @@
 
 ## 2026-12-03 追記（レビュー担当の確認）
 - STEADY ST102：Amazon 製品仕様欄に収納時 W42×D44×H130cm の記載あり。最大使用者体重は登録情報 100kg・商品説明 約120kg と同じページで食い違う → 記事では併記。
+
+## 2026-12-16 「どっち」記事2本（spin-bike-vs-fitness-bike-docchi / running-pad-vs-treadmill-docchi）
+
+- 新しいASINの確認はなし。すべて上の記録で確認済みのものを再利用し、ALINCO AFW5025AC・AFR3026AK は最新の判定どおり search。
+- ALINCO AFB4024 の連続使用時間30分は、ALINCO 公式の製品ページ（https://alinco.co.jp/fitness/product/detail/AFB4024/）で確認。
+- 未確認：BARWING BW-SRM16M の折りたたみ時の寸法と組み立ての要否（検索結果に別の情報があり、販売ページの再確認が必要）。価格見直しのときに確かめる。

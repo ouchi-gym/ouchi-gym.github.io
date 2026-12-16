@@ -3,7 +3,7 @@ title: フィットネスバイクおすすめ比較｜負荷方式（マグネ�
 slug: fitness-bike-load-noise-comparison
 description: マンションで使うフィットネスバイクを、負荷方式（マグネット・ファン・摩擦）と騒音の公表値、本体サイズ・重量・最大使用者体重・折りたたみ時のサイズで比較。STEADY・ALINCO・MERACHの6機種の公開仕様から、夜間にも使いやすい1台を選べます。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-16
 priceCheckedOn: "2026年11月30日"
 category: fitness-bike
 type: comparison
@@ -174,6 +174,8 @@ STEADY は ST102 で「40dB以下」、ST128 で「30dB台」と販売ページ�
 :::
 
 ### 漕ぐ姿勢の違い
+
+スピンバイクと迷っている場合は、[スピンバイクとフィットネスバイクの違い](/articles/spin-bike-vs-fitness-bike-docchi/)を先にご覧ください。
 
 フィットネスバイクには、一般的な自転車に近い姿勢のアップライトバイク、前傾姿勢で漕ぐスピンバイク、背もたれに寄りかかって漕ぐリカンベントバイクがあります。今回は、STEADY ST102・ALINCO AFBX4123・AFB4024・AFB5219 がアップライト型、STEADY ST128 がスピンバイク、MERACH S08 がリカンベント型です。姿勢の好みは人によるため、家族で使う場合は全員が座れる型を選んでください。
 
