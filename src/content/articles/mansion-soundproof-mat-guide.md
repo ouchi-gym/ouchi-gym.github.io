@@ -3,7 +3,7 @@ title: マンションでの防音・防振マットの選び方｜下の階へ�
 slug: mansion-soundproof-mat-guide
 description: ルームランナーやフィットネスバイクをマンションで使うときの防音・防振マットの選び方を解説。床衝撃音の種類、マットの厚さ・素材・サイズの決め方、機種別の対応サイズ早見表、床の荷重の考え方まで、数字で整理します。
 date: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-20
 priceCheckedOn: "2026年11月30日"
 category: setup-noise
 type: guide
@@ -21,9 +21,9 @@ products:
   - name: BARWING ルームランナー専用マット
     price: "¥4,800前後"
     rating: 3.8
-    spec: "1,860×800mm・厚さ5mm（商品説明）／ポリウレタン"
-    pros: ["長さ186cmで大型のルームランナーまで覆える", "BARWINGの大型ルームランナー用として用意されたマット", "1kgと軽く敷きやすい"]
-    cons: ["厚さ5mmと薄い", "登録情報の寸法（190×85.5cm）と商品説明の寸法が一致しない"]
+    spec: "190×85.5cm・厚さ0.5cm（メーカー直販ページ）／ウレタン"
+    pros: ["長さ190cmで大型のルームランナーまで覆える", "BARWINGの大型ルームランナー用として用意されたマット", "1kgと軽く敷きやすい"]
+    cons: ["厚さ5mmと薄い", "Amazonの商品説明は1,860×800mmで、メーカー直販の190×85.5cmと合わない"]
     affiliate:
       amazon: "B0B76QW46C"
       rakuten: ""
@@ -112,7 +112,7 @@ flow:
     q4: { q: "本体の全長が140cmを超える？（全長＋10cmが150cmを超える）", yes: r_long, no: r_exp }
     r_steady: { result: "STEADY ST137-76", product: 1, text: "115×76cm・厚さ約6mm。長さ115cmなのでルームランナーには足りません。" }
     r_exp: { result: "ALINCO EXP150", product: 3, text: "幅90×奥行150cm・厚さ9mm。全長140cmを超える機種には足りません。" }
-    r_long: { result: "ALINCO EXM1700 / BARWING 専用マット", product: [4, 2], text: "長さ170cm（EXM1700）・186cm（BARWING）。BARWINGは厚さ5mmと薄めです。全長＋10cmがマットの長さに収まるかを確認してください。" }
+    r_long: { result: "ALINCO EXM1700 / BARWING 専用マット", product: [4, 2], text: "長さ170cm（EXM1700）・190cm（BARWING）。BARWINGは厚さ5mmと薄めです。全長＋10cmがマットの長さに収まるかを確認してください。" }
     r_joint: { result: "ジョイントマットを組み合わせる", product: 6, text: "幅90cmのシート型では左右の余裕が足りません。60cm角なら横2枚×縦4枚（8枚）で覆えます。型番が特定しにくいため、検索結果でサイズ（60cm角）と厚さ、価格を確認してください。" }
   note: "※必要なサイズの目安は、本体の幅・奥行きに前後左右5cm以上を足した大きさです。下の早見表もあわせて確認してください。"
 ---
@@ -192,10 +192,10 @@ flow:
 | STEADY ST102（バイク） | 42×84cm | 52×94cm以上 | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか |
 | ALINCO AFBX4123（バイク） | 46×91cm | 56×101cm以上 | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか |
 | ALINCO AFB5219（バイク） | 50×94cm | 60×104cm以上 | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか |
-| STEADY ST128（スピンバイク） | 52×110cm | 62×120cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
+| STEADY ST128（スピンバイク） | 53×112cm | 63×122cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
 | ALINCO AFR3026AK（ルームランナー） | 62×128cm | 72×138cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
 | WalkingPad S1（ランニングパッド） | 51.8×144.5cm | 約62×155cm以上 | ALINCO EXM1700、BARWING 専用マット、Horizon YHZM0007 |
-| BARWING BW-SRM16M（ルームランナー） | 65×138cm | 75×148cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
+| BARWING BW-SRM16M（ルームランナー。寸法はAmazonの記載） | 65×138cm | 75×148cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
 | Horizon T101（ルームランナー） | 84×181cm | 94×191cm以上 | 単体で収まるものなし（ジョイントマットを組み合わせる） |
 
 Horizon T101 のように大型の機種では、幅90cmのシート型では左右の余裕が足りません。60cm角のジョイントマットなら、横2枚×縦4枚（120×240cm、8枚）で覆えます。6枚セットなら2セット必要になる計算です。
@@ -313,4 +313,8 @@ A. マシンの使用時の外形寸法（幅×奥行き）に、前後左右そ
 
 マシンそのものの選び方は、[ルームランナーおすすめ比較](/articles/treadmill-mansion-comparison/)と[フィットネスバイクおすすめ比較](/articles/fitness-bike-load-noise-comparison/)で、設置サイズと重さを含めて比較しています。
 
-※マットとマシンの仕様は各メーカー・販売ページの公開値（2026年11月30日確認）、必要サイズと1㎡あたりの重さは公開値をもとにした編集部の計算です。当サイトが測定した数値ではありません。価格・仕様は変動するため、購入前に各販売ページでご確認ください。
+※BARWING BW-SRM16M の数値は、Amazonの販売ページの記載です。メーカーの製品一覧では同じ型番を確認できませんでした（2026年12月20日）。最大使用者体重は110kgと150kgで食い違うため、低いほうを目安にし、購入前に販売元へ確認してください。
+
+※ALINCO の AFR3026AK・AFW5025AC・AFBX4123 の数値は、販売ページの記載です。メーカー公式サイトの製品一覧では、同じ型番を確認できませんでした（2026年12月20日）。
+
+※マットとマシンの仕様は各メーカー・販売ページの公開値（2026年11月30日確認。BARWING 専用マットと STEADY ST128 は12月20日に公式・メーカー直販ページで再確認）、必要サイズと1㎡あたりの重さは公開値をもとにした編集部の計算です。当サイトが測定した数値ではありません。価格・仕様は変動するため、購入前に各販売ページでご確認ください。
