@@ -3,7 +3,7 @@ title: マンションでの防音・防振マットの選び方｜下の階へ�
 slug: mansion-soundproof-mat-guide
 description: ルームランナーやフィットネスバイクをマンションで使うときの防音・防振マットの選び方を解説。床衝撃音の種類、マットの厚さ・素材・サイズの決め方、機種別の対応サイズ早見表、床の荷重の考え方まで、数字で整理します。
 date: 2026-12-01
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年11月30日"
 category: setup-noise
 type: guide
@@ -113,7 +113,7 @@ flow:
     r_steady: { result: "STEADY ST137-76", product: 1, text: "115×76cm・厚さ約6mm。長さ115cmなのでルームランナーには足りません。" }
     r_exp: { result: "ALINCO EXP150", product: 3, text: "幅90×奥行150cm・厚さ9mm。全長140cmを超える機種には足りません。" }
     r_long: { result: "ALINCO EXM1700 / BARWING 専用マット", product: [4, 2], text: "長さ170cm（EXM1700）・190cm（BARWING）。BARWINGは厚さ5mmと薄めです。全長＋10cmがマットの長さに収まるかを確認してください。" }
-    r_joint: { result: "ジョイントマットを組み合わせる", product: 6, text: "幅90cmのシート型では左右の余裕が足りません。60cm角なら横2枚×縦4枚（8枚）で覆えます。型番が特定しにくいため、検索結果でサイズ（60cm角）と厚さ、価格を確認してください。" }
+    r_joint: { result: "ジョイントマットを組み合わせる", product: 6, text: "幅90cmのシート型では左右の余裕が足りません。60cm角なら横2枚×縦4枚（8枚）で覆えます。6枚入りのセットは2セット必要です。型番が特定しにくいため、検索結果でサイズ（60cm角）と厚さ、価格を確認してください。" }
   note: "※必要なサイズの目安は、本体の幅・奥行きに前後左右5cm以上を足した大きさです。下の早見表もあわせて確認してください。"
 ---
 

@@ -3,7 +3,7 @@ title: ランニングパッドとルームランナーはどっち？手すり�
 slug: running-pad-vs-treadmill-docchi
 description: 手すりのないランニングパッドと、手すり付きのルームランナーはどっちを選ぶ？最高速度・設置寸法・たたんだときの形・重さ・耐荷重・連続使用時間の公表値を5機種で並べ、歩くだけか走るか、どこにしまうかで合うほうを整理します。
 date: 2026-12-16
-updated: 2026-12-20
+updated: 2026-12-23
 category: treadmill
 type: comparison
 tags: [ランニングパッド, ルームランナー, 違い, 手すり, 比較]
@@ -63,10 +63,10 @@ chart:
 quickPicks:
   - label: 歩くだけ・家具の下にしまう → ランニングパッド
     product: 1
-    reason: 二つ折りで長さ81cm・厚さ13.8cm。最高6km/h、連続使用120分
+    reason: 二つ折りで長さ81cm・厚さ13.8cm。最高6km/h、連続使用120分。最大使用者体重は110kg
   - label: 走りたい・置き場所は固定 → ルームランナー
     product: 3
-    reason: 最高16km/h、連続使用100分。33kg・約0.90㎡の置き場所が必要
+    reason: 最高16km/h、連続使用100分。33kg・約0.90㎡の置き場所が必要。最大使用者体重は110kgと150kgの記載があるため、110kgが目安
   - label: 決めきれない → 手すりを倒せるタイプ
     product: 2
     reason: 手すりを起こす・倒すを選べる。最高12km/h（倒した状態で出せる速度は要確認）
@@ -80,7 +80,7 @@ flow:
     q4: { q: "1回に30分より長く使う、または使う人の体重が90kgを超える？", yes: r_z1, no: r_pad }
     r_run: { result: "ルームランナー（BARWING BW-SRM16M）", product: 3, text: "最高16km/h、連続100分。最大使用者体重は110kgと150kgの記載があるため、低いほうの110kgを目安に考えてください。" }
     r_mid: { result: "手すりを倒せるタイプ（BARWING BW-WKM01）", product: 2, text: "幅55.2×奥行約121cmで最高12km/h。この機種でも後ろの安全スペースは必要です。確保できないなら、走るのは屋外にする方法もあります。" }
-    r_rail: { result: "手すり付き（ALINCO AFR3026AK / BARWING BW-WKM01）", product: [5, 2], text: "たたんだ寸法まで分かるのはAFR3026AK。手すりを使わない日もあるならBW-WKM01です。" }
+    r_rail: { result: "手すり付き（ALINCO AFR3026AK / BARWING BW-WKM01）", product: [5, 2], text: "たたんだ寸法まで分かるのはAFR3026AK（使用体重制限100kg）。手すりを使わない日もあるならBW-WKM01です。" }
     r_z1: { result: "ランニングパッド（WalkingPad Z1）", product: 1, text: "連続120分、最大使用者体重110kg。110kgを超える人は使えません。その場合は、登録情報で150kgとされるBW-WKM01を、販売元に上限を確認したうえで検討してください。" }
     r_pad: { result: "ランニングパッド（WalkingPad Z1 / ALINCO AFW5025AC）", product: [1, 4], text: "短くたたむならZ1、軽さならAFW5025AC。AFW5025ACは連続30分・体重90kgまでです。" }
   note: "※メーカー・販売ページの公表値をもとにした分け方です。"

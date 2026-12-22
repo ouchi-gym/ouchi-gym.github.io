@@ -3,7 +3,7 @@ title: ルームランナーの下の階への振動対策｜設置位置・マ�
 slug: treadmill-downstairs-vibration-placement-time-guide
 description: マンションでルームランナーを使うときの下の階への振動を、設置位置・マットの敷き方・使う時間帯の3方向から整理。床衝撃音の測り方、着地回数と接地点の荷重の計算、マット3点の仕様まで、数字と確認先で解説します。
 date: 2026-12-03
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: setup-noise
 type: guide
@@ -64,7 +64,7 @@ quickPicks:
   - label: 本体が幅80cm以下で、長さが140cmを超え160cm以下
     product: 2
     reason: 幅90×長さ170cm・厚さ9mm。対応機種が商品ページに明記されている
-  - label: 本体の長さが160cm超〜175cm以下の大型機
+  - label: 本体が幅70cm以下で、長さが160cm超〜175cm以下の大型機
     product: 3
     reason: 長さ190cmで長さ175cm以下の大型機まで覆えるが、厚さは5mmと薄め
 flow:

@@ -3,7 +3,7 @@ title: ルームランナーとフィットネスバイクはどっち？マン�
 slug: treadmill-vs-fitness-bike-mansion
 description: マンションで家庭用フィットネスマシンを買うなら、ルームランナーとフィットネスバイクのどちらが合うのかを、設置面積・収納・本体重量・床に伝わる音と振動・電気代・価格帯で比較。代表的な5機種の公開仕様と判断の早見表から、部屋と生活時間に合う方を決められます。
 date: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: setup-noise
 type: guide
@@ -82,13 +82,13 @@ chart:
 quickPicks:
   - label: 早朝・夜間が中心
     product: 1
-    reason: 着地の衝撃がないバイクで、使用時の設置面積約0.35㎡と5機種で最も小さい
+    reason: 着地の衝撃がないバイクで、使用時の設置面積約0.35㎡と5機種で最も小さい。最大使用者体重は販売ページ100kg・公式120kg
   - label: 家具の下にしまいたい
     product: 3
-    reason: 厚さ約13cmの薄型で、ソファやベッドの下に入れやすい（最高6km/h）
+    reason: 厚さ約13cmの薄型で、ソファやベッドの下に入れやすい（最高6km/h）。使用体重制限は90kg
   - label: 歩く・走る動作をしたい
     product: 4
-    reason: 最高10km/hで軽く走る用途にも対応し、折りたたむと設置面積が約0.33㎡になる
+    reason: 最高10km/hで軽く走る用途にも対応し、折りたたむと設置面積が約0.33㎡になる。使用体重制限は100kg
 flow:
   title: ルームランナーとフィットネスバイク、どっちが合う？
   start: q1
@@ -96,9 +96,9 @@ flow:
     q1: { q: "使えるのは早朝・夜間が中心？", yes: r_bike, no: q2 }
     q2: { q: "歩く・走る動作をしたいと決まっている？", yes: r_run, no: q3 }
     q3: { q: "ベッドやソファの下にしまって床を空けたい？", yes: r_thin, no: r_bike }
-    r_bike: { result: "フィットネスバイク（例：STEADY ST102 / ALINCO AFBX4123）", product: [1, 2], text: "着地の衝撃がなく、折りたたみ式は使用時0.35〜0.42㎡前後。乾電池式のメーターならコンセントも要りません。" }
-    r_run: { result: "ルームランナー（例：ALINCO AFR3026AK）", product: 4, text: "バイクでは代わりになりません。歩くだけなら、薄型の ALINCO AFW5025AC や WalkingPad S1 も候補です。" }
-    r_thin: { result: "薄型ルームランナー（例：ALINCO AFW5025AC）", product: 3, text: "厚さ13cm前後の板状で、家具の下に寝かせてしまえる機種があります。" }
+    r_bike: { result: "フィットネスバイク（例：STEADY ST102 / ALINCO AFBX4123）", product: [1, 2], text: "着地の衝撃がなく、折りたたみ式は使用時0.35〜0.42㎡前後。乾電池式のメーターならコンセントも要りません。使用体重制限は AFBX4123 が90kg（適応身長160〜180cm）、ST102 が販売ページ100kg・公式120kgです。" }
+    r_run: { result: "ルームランナー（例：ALINCO AFR3026AK）", product: 4, text: "バイクでは代わりになりません。歩くだけなら、薄型の ALINCO AFW5025AC や WalkingPad S1 も候補です。体重の上限は AFR3026AK と S1 が100kg、AFW5025AC が90kgです。" }
+    r_thin: { result: "薄型ルームランナー（例：ALINCO AFW5025AC）", product: 3, text: "厚さ13cm前後の板状で、家具の下に寝かせてしまえる機種があります。AFW5025AC は使用体重制限90kg・連続使用30分です。" }
   note: "※早見表と同じく、「使う時間帯」と「床に空けられる広さ」を先に決めると絞り込みやすくなります。"
 ---
 

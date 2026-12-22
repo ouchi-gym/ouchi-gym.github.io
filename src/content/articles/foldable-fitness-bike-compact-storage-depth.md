@@ -3,7 +3,7 @@ title: 折りたたみフィットネスバイクの比較｜収納時の奥行�
 slug: foldable-fitness-bike-compact-storage-depth
 description: 折りたたみ式フィットネスバイク4機種を、使用時と収納時の奥行き・高さ・本体重量・最大使用者体重で比較。収納時の床面積の計算式、販売ページで数値が食い違う点、置き場所の測り方まで、公開仕様と編集部の計算で整理します。
 date: 2026-12-03
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年12月3日"
 category: fitness-bike
 type: comparison
@@ -69,7 +69,7 @@ chart:
 quickPicks:
   - label: 収納時の奥行きをいちばん短くしたい
     product: 2
-    reason: 折りたたみ時の寸法を公表している2機種のうち奥行きが短い（42.5cm）。ただし収納時の高さは140cm
+    reason: 折りたたみ時の寸法を公表している2機種のうち奥行きが短い（42.5cm）。ただし収納時の高さは140cm。使用体重制限は約90kg、適応身長は約160〜180cm
   - label: 収納時の高さを抑えたい・体重が90kgに近い
     product: 1
     reason: 折りたたみ時 幅42×奥行44×高さ130cmで、ALINCOより10cm低い。最大使用者体重は公式120kg・販売ページの登録情報100kgと食い違うので、100kg超なら販売元に確認を
@@ -83,9 +83,9 @@ flow:
     q1: { q: "背もたれに寄りかかって座りたい？", yes: r_haige, no: q2 }
     q2: { q: "使用者の体重が90kg近い、またはそれ以上？", yes: r_st102, no: q3 }
     q3: { q: "収納時の高さを130cm以内に抑えたい？", yes: r_st102, no: r_alinco }
-    r_alinco: { result: "ALINCO AFBX4123", product: 2, text: "折りたたみ時 W46×D42.5×H140cm。ただし使用体重制限は約90kg、連続使用は約30分です。" }
+    r_alinco: { result: "ALINCO AFBX4123", product: 2, text: "折りたたみ時 W46×D42.5×H140cm。ただし使用体重制限は約90kg、連続使用は約30分です。適応身長は約160〜180cmです（ST102は145〜185cm）。" }
     r_haige: { result: "HAIGE HG-QB-J917B", product: 3, text: "背もたれ付きの折りたたみ式。ただし寸法と耐荷重が販売ページ内で食い違うため、購入前に販売元で確認してください。" }
-    r_st102: { result: "STEADY ST102", product: 1, text: "折りたたみ時 W42×D44×H130cm（製品仕様欄）。最大使用者体重は公式120kg・販売ページ100kgです。100kgを超える方は販売元に確認してください。" }
+    r_st102: { result: "STEADY ST102", product: 1, text: "折りたたみ時 W42×D44×H130cm（製品仕様欄）。最大使用者体重は公式120kg・販売ページ100kgです。100kgを超える方は販売元に確認してください。適応身長は145〜185cmです。" }
   note: "※背もたれ付きやさらに大きな使用者体重が必要な場合は、リカンベントバイクの比較記事も確認してください。"
 ---
 

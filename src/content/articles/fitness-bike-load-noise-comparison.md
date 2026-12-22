@@ -3,7 +3,7 @@ title: フィットネスバイクおすすめ比較｜負荷方式（マグネ�
 slug: fitness-bike-load-noise-comparison
 description: マンションで使うフィットネスバイクを、負荷方式（マグネット・ファン・摩擦）と騒音の公表値、本体サイズ・重量・最大使用者体重・折りたたみ時のサイズで比較。STEADY・ALINCO・MERACHの6機種の公開仕様から、夜間にも使いやすい1台を選べます。
 date: 2026-12-01
-updated: 2026-12-22
+updated: 2026-12-23
 priceCheckedOn: "2026年11月30日"
 category: fitness-bike
 type: comparison
@@ -95,13 +95,13 @@ chart:
 quickPicks:
   - label: 使うたびに片付けたい
     product: 1
-    reason: 折りたたむと奥行き約44cmになり、販売ページで稼働音40dB以下と公表している
+    reason: 折りたたむと奥行き約44cmになり、販売ページで稼働音40dB以下と公表している。最大使用者体重は公式120kg・販売ページ100kg
   - label: 置きっぱなしで家族と
     product: 3
     reason: 耐荷重120kgで、奥行き78.5cmと据え置き型では短い
   - label: 負荷を細かく変えたい
     product: 4
-    reason: マグネット式の無段階調整（説明文）のスピンバイクで、稼働音30dB台（販売ページ記載）
+    reason: マグネット式の無段階調整（説明文）のスピンバイクで、稼働音30dB台（販売ページ記載）。最大使用者体重は120kg
 flow:
   title: あなたに合うフィットネスバイクはどれ？
   start: q1
@@ -109,10 +109,10 @@ flow:
     q1: { q: "使うたびに片付けたい（折りたたみ式がいい）？", yes: r_fold, no: q2 }
     q2: { q: "背もたれに寄りかかり、座ったまま漕ぎたい？", yes: r_s08, no: q3 }
     q3: { q: "負荷を細かく変えたい（前傾姿勢のスピンバイクでもよい）？", yes: r_st128, no: r_alinco }
-    r_fold: { result: "STEADY ST102 / ALINCO AFBX4123", product: [1, 2], text: "折りたたむと奥行き約44cm（ST102）・42.5cm（AFBX4123）。最大使用者体重は ST102 が公式120kg・販売ページ100kg、AFBX4123 が90kgです。ST102 で100kgを超える方は販売元に確認してください。" }
-    r_s08: { result: "MERACH S08", product: 5, text: "背もたれ付きのリカンベント型。設置面積は約0.88㎡と6機種で最大なので、置き場所を先に測ってください。" }
-    r_st128: { result: "STEADY ST128", product: 4, text: "マグネット式のスピンバイクで、最大使用者体重120kg。本体約26kgで折りたためません。" }
-    r_alinco: { result: "ALINCO AFB4024 / AFB5219", product: [3, 6], text: "どちらも耐荷重120kgの据え置き型。AFB5219は30.5kgと重く、漕いでいるときに安定しやすい。" }
+    r_fold: { result: "STEADY ST102 / ALINCO AFBX4123", product: [1, 2], text: "折りたたむと奥行き約44cm（ST102）・42.5cm（AFBX4123）。最大使用者体重は ST102 が公式120kg・販売ページ100kg、AFBX4123 が90kgです。ST102 で100kgを超える方は販売元に確認してください。適応身長は ST102 が145〜185cm、AFBX4123 が160〜180cmです。" }
+    r_s08: { result: "MERACH S08", product: 5, text: "背もたれ付きのリカンベント型。設置面積は約0.88㎡と6機種で最大なので、置き場所を先に測ってください。最大推奨重量は100kg（販売ページ記載）です。" }
+    r_st128: { result: "STEADY ST128", product: 4, text: "マグネット式のスピンバイクで、最大使用者体重120kg。本体約26kgで折りたためません。適応身長は約155〜185cmです。" }
+    r_alinco: { result: "ALINCO AFB4024 / AFB5219", product: [3, 6], text: "どちらも耐荷重120kgの据え置き型。AFB5219は30.5kgと重く、漕いでいるときに安定しやすい。AFB4024 の適応身長は約150〜180cmです。" }
   note: "※6機種はすべてマグネット式です。夜間に使うならファン式は避け、防振マットを同時に選んでください。"
 ---
 

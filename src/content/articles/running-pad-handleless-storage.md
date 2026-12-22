@@ -3,7 +3,7 @@ title: ランニングパッドおすすめ比較｜ハンドルなし・薄型�
 slug: running-pad-handleless-storage
 description: ハンドルのない薄型ランニングパッド・ウォーキングパッドを、収納時の厚さと床面積、折りたたみの有無、本体重量、最高速度、最大使用者体重、稼働音の公表値で比較。ALINCO・WalkingPad・アイリスプラザ・BARWINGの5機種から、ベッドやソファの下にしまえる1台を選べます。
 date: 2026-12-01
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: treadmill
 type: comparison
@@ -78,13 +78,13 @@ chart:
 quickPicks:
   - label: 軽さと手軽さ優先
     product: 1
-    reason: 本体17.5kgと5機種で最も軽く、厚さ13cmのまま折りたたまずに家具の下へ入れられる
+    reason: 本体17.5kgと5機種で最も軽く、厚さ13cmのまま折りたたまずに家具の下へ入れられる。使用体重制限は90kg
   - label: 収納時の床を小さく
     product: 2
-    reason: 二つ折りで長さ82.5cmになり、収納時の床面積は約0.43㎡。連続使用120分
+    reason: 二つ折りで長さ82.5cmになり、収納時の床面積は約0.43㎡。連続使用120分。最大使用者体重は100kg
   - label: 家具の下の隙間が低い
     product: 4
-    reason: ハンドルを倒すと厚さ約9.5cmで、5機種で最も薄い
+    reason: ハンドルを倒すと厚さ約9.5cmで、5機種で最も薄い。長さは約111cm必要。耐荷重は約100kgと約90kgの記載がある
 flow:
   title: あなたに合うランニングパッドはどれ？
   start: q1
@@ -92,8 +92,8 @@ flow:
     q1: { q: "しまう場所の隙間が低く、厚さ13〜14cm前後の本体では入らない？", yes: r_iris, no: q2 }
     q2: { q: "収納場所の長さ（奥行き）が122cm（ALINCO AFW5025AC の長さ）に届かない？", yes: r_fold, no: q3 }
     q3: { q: "歩くときにハンドルにつかまりたい、または6km/hより速い速度も使いたい？", yes: r_bw, no: r_alinco }
-    r_iris: { result: "アイリスプラザ VIR-005TK", product: 4, text: "ハンドルを倒すと厚さ約9.5cm。耐荷重の記載が約100kg／約90kgで食い違うため、体重が90kgに近い人は販売元に確認を。" }
-    r_fold: { result: "WalkingPad S1 / Z1", product: [2, 3], text: "二つ折りで長さ81〜82.5cm。最大使用者体重はS1が100kg、Z1が110kg。" }
+    r_iris: { result: "アイリスプラザ VIR-005TK", product: 4, text: "ハンドルを倒すと厚さ約9.5cm。長さは約111cm必要です。耐荷重の記載が約100kg／約90kgで食い違うため、体重が90kgに近い人は販売元に確認を。" }
+    r_fold: { result: "WalkingPad S1 / Z1", product: [2, 3], text: "二つ折りで長さ81〜82.5cm。最大使用者体重はS1が100kg、Z1が110kg。どちらもハンドルなしで、最高6km/hの歩行用です。" }
     r_bw: { result: "BARWING BW-WKM01", product: 5, text: "ハンドルを倒す・起こすを選べ、最高12km/h。倒したときの厚さは公表されていないので、家具の下に入れるなら販売元に確認を。" }
     r_alinco: { result: "ALINCO AFW5025AC", product: 1, text: "本体17.5kgで最も軽く、折る手間がありません。使用体重制限90kg・連続30分に注意。" }
   note: "※質問は記事の「まとめ」の絞り込み順に沿っています。隙間の高さは、床から家具のいちばん低いところまでを測ってください。"

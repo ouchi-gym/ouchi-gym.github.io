@@ -3,7 +3,7 @@ title: 家庭用クロストレーナーおすすめ比較｜設置サイズと�
 slug: cross-trainer-ceiling-height-comparison
 description: 家庭用クロストレーナーを、設置サイズ・設置面積・本体重量・最大使用者体重・負荷方式・電源で比較。使用中の頭の高さを「ペダルの高さ＋身長」で計算する方法と天井高の確認手順もまとめ、アルインコ・MERACH・Sunny・SOLE・Horizonの5機種から部屋に合う1台を選べます。
 date: 2026-12-01
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年12月1日"
 category: rowing-other
 type: comparison
@@ -82,13 +82,13 @@ chart:
 quickPicks:
   - label: 置き場所が限られる
     product: 2
-    reason: 奥行き95.4cm・設置面積約0.58㎡、高さ147cmと5機種で最も小さく低い
+    reason: 奥行き95.4cm・設置面積約0.58㎡、高さ147cmと5機種で最も小さく低い。最大使用者体重の記載は見当たらない
   - label: 軽さ・コンセント不要
     product: 3
-    reason: 本体約27.6kgと5機種で最も軽く、メーターは単4乾電池で動く
+    reason: 本体約27.6kgと5機種で最も軽く、メーターは単4乾電池で動く。推奨最高体重は約100kg
   - label: 国内メーカーの公表仕様
     product: 1
-    reason: 国内メーカーが仕様と保証期間を公表し、メーターは乾電池式でコンセントが要らない
+    reason: 国内メーカーが仕様と保証期間を公表し、メーターは乾電池式でコンセントが要らない。耐荷重は120kg
 flow:
   title: あなたに合うクロストレーナーはどれ？
   start: q1
@@ -97,10 +97,10 @@ flow:
     q2: { q: "コンパクトな3機種（奥行き1m前後）で重視したいのは？", options: [{ label: "置き場所をできるだけ小さく", next: r_mr }, { label: "軽さとコンセント不要", next: r_sunny }, { label: "国内メーカーの公表仕様", next: r_al }] }
     q3: { q: "大型の2機種で重視したいのは？", options: [{ label: "幅の細さと傾斜の調整", next: r_sole }, { label: "天井高を計算できる公表値とサポート体制", next: r_hz }, { label: "コンパクトな機種でよい", next: q2 }] }
     r_mr: { result: "MERACH MR-E19B", product: 2, text: "設置面積約0.58㎡・高さ147cm。本体重量・最大使用者体重・電源の記載が見当たらないため、購入前に販売元で確認を。" }
-    r_sunny: { result: "Sunny SF-E322002", product: 3, text: "約27.6kgで最も軽く、乾電池式のメーター。登録情報の保証欄は「保証なし」の表示です。" }
+    r_sunny: { result: "Sunny SF-E322002", product: 3, text: "約27.6kgで最も軽く、乾電池式のメーター。登録情報の保証欄は「保証なし」の表示です。推奨最高体重は約100kgです。" }
     r_al: { result: "アルインコ AFC1000", product: 1, text: "耐荷重120kg・保証1年を公表。連続使用時間は30分です。" }
     r_sole: { result: "SOLE E20", product: 4, text: "幅53cm・傾斜3段階。体重の上限は、米国公式の約136kgを目安にしてください（販売ページは150kg）。奥行き166cmで、価格は20万円前後と高めです。" }
-    r_hz: { result: "Horizon EX59-24", product: 5, text: "ステップ高25cmを公表。長さ186cm・74.5kgと最大で、確認時点でAmazonの在庫・カート表示はありませんでした。" }
+    r_hz: { result: "Horizon EX59-24", product: 5, text: "ステップ高25cmを公表。長さ186cm・74.5kgと最大で、確認時点でAmazonの在庫・カート表示はありませんでした。最大使用者重量は136kgです。" }
   note: "※どれを選ぶ場合も、「ペダルの高さ＋マットの厚さ＋身長」で頭の高さを出し、天井や照明器具の下端と比べてください。"
 ---
 

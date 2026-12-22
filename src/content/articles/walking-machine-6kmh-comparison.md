@@ -3,7 +3,7 @@ title: ウォーキングマシンおすすめ比較｜最高時速6kmの歩行�
 slug: walking-machine-6kmh-comparison
 description: 最高時速6kmの歩行用ウォーキングマシン5機種と、最高10km/hの1機種を、ベルトの長さ・速度の下限・連続使用時間・稼働音の公表値・設置面積・消費電力で比較。ハンドルの有無や折りたたみ、低速から使えるかまで、マンションで使う前提で絞り込めます。
 date: 2026-12-02
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年12月2日"
 category: treadmill
 type: comparison
@@ -98,7 +98,7 @@ quickPicks:
     reason: 厚さ13cm・約17.5kgで、リモコン操作のハンドルなし。ただし連続使用30分・体重制限90kg
   - label: 低速から使え、消費電力も確認したい
     product: 2
-    reason: 0.8km/hから0.1km/h単位で調整でき、消費電力130Wを商品ページに明記
+    reason: 0.8km/hから0.1km/h単位で調整でき、消費電力130Wを商品ページに明記。使用制限体重は90kg
   - label: 折りたたんで収納の長さを抑えたい
     product: 4
     reason: 折りたたむと長さ81cm・厚さ13.8cm。連続使用120分・最大使用者体重110kg
@@ -109,13 +109,13 @@ flow:
     q1: { q: "ハンドルのない薄型（リモコンなどで操作するタイプ）でよい？", yes: q2, no: q3 }
     q2: { q: "半分に折りたたんで、収納時の長さを80cm台に抑えたい？", yes: q4, no: r_afw5025 }
     q3: { q: "ハンドル付きで、何を優先する？", options: [{ label: "0.6km/hなどの低速から調整したい", next: r_afw4925 }, { label: "消費電力が公表された機種がいい", next: r_af3716 }, { label: "2万円前後に抑えたい", next: r_vir }] }
-    q4: { q: "最大使用者体重の余裕と、価格のどちらを重視する？", options: [{ label: "最大使用者体重に余裕（110kg）があり、価格も抑えたい", next: r_z1 }, { label: "価格より、評価の高い機種を選びたい", next: r_s1 }] }
+    q4: { q: "最大使用者体重の余裕と、操作のしかたのどちらを重視する？", options: [{ label: "最大使用者体重に余裕（110kg）があり、価格も抑えたい", next: r_z1 }, { label: "歩く位置で速度が変わる操作がほしい（体重100kgまで）", next: r_s1 }] }
     r_afw5025: { result: "ALINCO AFW5025AC", product: 1, text: "厚さ13cm・約17.5kgのハンドルなし。連続使用30分・使用体重制限90kgの条件を確認してください。" }
-    r_afw4925: { result: "ALINCO AFW4925W", product: 3, text: "速度の下限0.6km/h・ロングハンドル。商品ページの記載に食い違いがあるため、購入前に仕様の再確認を。" }
-    r_af3716: { result: "ALINCO AF3716JK", product: 2, text: "消費電力130W、0.8〜6.0km/h。本体37kgなので搬入と設置場所の確認が先です。" }
-    r_vir: { result: "アイリスプラザ VIR-005TK", product: 6, text: "2万円前後で折りたたみ時の厚さ約9.5cm。連続使用時間と消費電力は商品ページに見当たりません。" }
+    r_afw4925: { result: "ALINCO AFW4925W", product: 3, text: "速度の下限0.6km/h・ロングハンドル。商品ページの記載に食い違いがあるため、購入前に仕様の再確認を。使用体重制限は100kg・連続30分です。" }
+    r_af3716: { result: "ALINCO AF3716JK", product: 2, text: "消費電力130W、0.8〜6.0km/h。本体37kgなので搬入と設置場所の確認が先です。使用制限体重は90kg・連続30分です。" }
+    r_vir: { result: "アイリスプラザ VIR-005TK", product: 6, text: "2万円前後で折りたたみ時の厚さ約9.5cm。連続使用時間と消費電力は商品ページに見当たりません。耐荷重は約100kgと約90kgの2通りの記載があります。" }
     r_z1: { result: "WalkingPad Z1", product: 4, text: "最大使用者体重110kg・走行面121×40cm。稼働音の記載は65dBです。" }
-    r_s1: { result: "WalkingPad S1", product: 5, text: "価格は6機種で最も高めですが、編集部評価は6機種で最も高い機種です。折りたたみ時は 82.5×51.8×13.6cm。" }
+    r_s1: { result: "WalkingPad S1", product: 5, text: "折りたたみ時は 82.5×51.8×13.6cm。最大使用者体重は100kgです。" }
   note: "※質問は記事の「まとめ」の順に沿っています。置き場所の寸法を測ってから最終確認してください。"
 ---
 
