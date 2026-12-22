@@ -3,7 +3,7 @@ title: ルームランナーおすすめ比較｜マンションで使える静�
 slug: treadmill-mansion-comparison
 description: マンション・賃貸で使うルームランナーとランニングパッドを、設置サイズ・折りたたみ時のサイズ・本体重量・最高速度・最大使用者体重・騒音の公表値・電気代で比較。7機種の公開仕様から、部屋と使い方に合う1台を絞り込めます。
 date: 2026-12-01
-updated: 2026-12-20
+updated: 2026-12-23
 priceCheckedOn: "2026年11月30日"
 category: treadmill
 type: comparison
@@ -111,6 +111,9 @@ quickPicks:
   - label: 公開値がそろった機種
     product: 4
     reason: 消費電力と折りたたみ寸法まで公表され、折りたたむと約0.33㎡まで小さくなる
+  - label: 本格的に走りたい（置き場所と床に余裕がある）
+    product: 5
+    reason: 最高16km/h・完成品で届く。33kg。耐荷重の表示が110kgと150kgで食い違うので、低いほうの110kgで考えてください。走ると歩くより下の階に響きやすいので、防振マットも一緒に
 flow:
   title: あなたに合うルームランナーはどれ？
   start: q1
@@ -315,8 +318,8 @@ A. 本体が重いほど床にかかる荷重は大きくなりますが、使�
 マンションでルームランナーを選ぶときは、次の順に絞り込むと迷いにくくなります。
 
 1. 置き場所と収納場所の寸法を測り、使用時サイズ・折りたたみ時サイズが収まる機種に絞る
-2. 歩くだけなら最高6km/hの薄型（ALINCO AFW5025AC・WalkingPad S1）、軽く走るなら12km/hクラス（BARWING BW-WKM01・STEADY ST152。ST152はアームを起こした形のとき）を候補にする
-3. 仕様の公開値がそろった機種を選びたいなら ALINCO AFR3026AK、本格的に走るなら BARWING BW-SRM16M や Horizon T101 を、設置場所と床を確認したうえで検討する
+2. 歩くだけなら最高6km/hの薄型（[ALINCO AFW5025AC](#p-2)・[WalkingPad S1](#p-6)）、軽く走るなら12km/hクラス（[BARWING BW-WKM01](#p-1)・[STEADY ST152](#p-3)。ST152はアームを起こした形のとき）を候補にする
+3. 仕様の公開値がそろった機種を選びたいなら [ALINCO AFR3026AK](#p-4)、本格的に走るなら [BARWING BW-SRM16M](#p-5) や [Horizon T101](#p-7) を、設置場所と床を確認したうえで検討する
 4. 防振マットを本体と同時に選ぶ
 
 マットの選び方は[マンションでの防音・防振マットの選び方](/articles/mansion-soundproof-mat-guide/)、音の小さいマシンから始めたい場合は[フィットネスバイクおすすめ比較](/articles/fitness-bike-load-noise-comparison/)もあわせてご覧ください。
