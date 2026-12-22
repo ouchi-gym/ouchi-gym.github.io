@@ -3,7 +3,7 @@ title: フィットネスバイクおすすめ比較｜負荷方式（マグネ�
 slug: fitness-bike-load-noise-comparison
 description: マンションで使うフィットネスバイクを、負荷方式（マグネット・ファン・摩擦）と騒音の公表値、本体サイズ・重量・最大使用者体重・折りたたみ時のサイズで比較。STEADY・ALINCO・MERACHの6機種の公開仕様から、夜間にも使いやすい1台を選べます。
 date: 2026-12-01
-updated: 2026-12-20
+updated: 2026-12-22
 priceCheckedOn: "2026年11月30日"
 category: fitness-bike
 type: comparison
@@ -12,7 +12,7 @@ products:
   - name: STEADY フィットネスバイク ST102
     price: "¥17,000前後"
     rating: 4.3
-    spec: "使用時 奥行約84×幅42×高さ109cm／折りたたみ時 奥行約44cm／14kg／マグネット式／稼働音40dB以下（販売ページ記載）／最大使用者体重120kg（公式）"
+    spec: "使用時 奥行約84×幅42×高さ109cm／折りたたみ時 奥行約44cm／14kg／マグネット式／稼働音40dB以下（販売ページ記載）／最大使用者体重120kg（公式）／100kg（販売ページ）"
     pros: ["折りたたむと奥行き約44cmになる", "販売ページで稼働音40dB以下と公表している", "連続使用100分、適応身長145〜185cm"]
     cons: ["販売ページの登録情報は体重100kg・負荷8段階で、公式（120kg・16段階）と食い違う", "本体14kgと軽めで、強く踏み込むと揺れを感じやすい"]
     affiliate:
@@ -109,7 +109,7 @@ flow:
     q1: { q: "使うたびに片付けたい（折りたたみ式がいい）？", yes: r_fold, no: q2 }
     q2: { q: "背もたれに寄りかかり、座ったまま漕ぎたい？", yes: r_s08, no: q3 }
     q3: { q: "負荷を細かく変えたい（前傾姿勢のスピンバイクでもよい）？", yes: r_st128, no: r_alinco }
-    r_fold: { result: "STEADY ST102 / ALINCO AFBX4123", product: [1, 2], text: "折りたたむと奥行き約44cm（ST102）・42.5cm（AFBX4123）。最大使用者体重は120kg（ST102、公式）・90kg（AFBX4123）です。" }
+    r_fold: { result: "STEADY ST102 / ALINCO AFBX4123", product: [1, 2], text: "折りたたむと奥行き約44cm（ST102）・42.5cm（AFBX4123）。最大使用者体重は ST102 が公式120kg・販売ページ100kg、AFBX4123 が90kgです。ST102 で100kgを超える方は販売元に確認してください。" }
     r_s08: { result: "MERACH S08", product: 5, text: "背もたれ付きのリカンベント型。設置面積は約0.88㎡と6機種で最大なので、置き場所を先に測ってください。" }
     r_st128: { result: "STEADY ST128", product: 4, text: "マグネット式のスピンバイクで、最大使用者体重120kg。本体約26kgで折りたためません。" }
     r_alinco: { result: "ALINCO AFB4024 / AFB5219", product: [3, 6], text: "どちらも耐荷重120kgの据え置き型。AFB5219は30.5kgと重く、漕いでいるときに安定しやすい。" }
