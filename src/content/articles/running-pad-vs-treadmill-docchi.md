@@ -79,7 +79,7 @@ flow:
     q3: { q: "歩くときに、つかまれる手すりがほしい？", yes: r_rail, no: q4 }
     q4: { q: "1回に30分より長く使う、または使う人の体重が90kgを超える？", yes: r_z1, no: r_pad }
     r_run: { result: "ルームランナー（BARWING BW-SRM16M）", product: 3, text: "最高16km/h、連続100分。最大使用者体重は110kgと150kgの記載があるため、低いほうの110kgを目安に考えてください。" }
-    r_mid: { result: "手すりを倒せるタイプ（BARWING BW-WKM01）", product: 2, text: "幅55.2×奥行約121cmで最高12km/h。この機種でも後ろの安全スペースは必要です。確保できないなら、走るのは屋外にする方法もあります。最大使用者体重は150kg（登録情報）です。" }
+    r_mid: { result: "手すりを倒せるタイプ（BARWING BW-WKM01）", product: 2, text: "幅55.2×奥行約121cmで最高12km/h。この機種でも後ろの安全スペースは必要です。確保できないなら、走るのは屋外にする方法もあります。最大使用者体重は150kg（登録情報）です。ベルトの寸法は確認できていないので、走るつもりなら購入前に販売元へ確認してください。" }
     r_rail: { result: "手すり付き（ALINCO AFR3026AK / BARWING BW-WKM01）", product: [5, 2], text: "たたんだ寸法まで分かるのはAFR3026AK（使用体重制限100kg）。手すりを使わない日もあるならBW-WKM01（150kg・登録情報）です。" }
     r_z1: { result: "ランニングパッド（WalkingPad Z1）", product: 1, text: "連続120分、最大使用者体重110kg。110kgを超える人は使えません。その場合は、登録情報で150kgとされるBW-WKM01を、販売元に上限を確認したうえで検討してください。" }
     r_pad: { result: "ランニングパッド（WalkingPad Z1 / ALINCO AFW5025AC）", product: [1, 4], text: "短くたたむならZ1（最大110kg）、軽さならAFW5025AC。AFW5025ACは連続30分・体重90kgまでです。" }
