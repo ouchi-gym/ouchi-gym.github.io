@@ -96,12 +96,15 @@ quickPicks:
   - label: 折りたたみ式・アップライトのバイク
     product: 1
     reason: 115×76cmでバイクの下に収まり、3,000円前後と手に取りやすい
-  - label: 中型のルームランナー・スピンバイク
+  - label: 全長140cmまで・幅80cmまでのルームランナー、スピンバイク
     product: 3
     reason: 幅90×奥行150cm・厚さ9mmで、中型のルームランナーやスピンバイクまで対応しやすい
-  - label: 全長140cmを超えるランニングパッド
+  - label: 全長140〜160cmのランニングパッドなど（幅80cmまで）
     product: 4
     reason: 長さ170cmで長い機種まで覆いやすく、商品ページに対応機種が明記されている
+  - label: 幅80cmを超える大型機（Horizon T101 など）
+    product: 6
+    reason: 幅90cmのシート型では足りない。60cm角を横2枚×縦4枚（8枚）。6枚入りは2セット必要
 flow:
   title: あなたのマシンに合うマットはどれ？
   start: q1
@@ -187,16 +190,19 @@ flow:
 
 当サイトの比較記事で取り上げた機種について、前後左右に5cmずつ足した必要サイズと、この記事の6点のうち単体で収まるマットを整理しました。
 
-| 機種 | 本体（幅×奥行き） | 必要なマットの目安 | 単体で収まるマット |
+| 機種 | 単体で収まるマット | 必要なマットの目安 | 本体（幅×奥行き） |
 |---|---|---|---|
-| STEADY ST102（バイク） | 42×84cm | 52×94cm以上 | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか |
-| ALINCO AFBX4123（バイク） | 46×91cm | 56×101cm以上 | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか |
-| ALINCO AFB5219（バイク） | 50×94cm | 60×104cm以上 | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか |
-| STEADY ST128（スピンバイク） | 53×112cm | 63×122cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
-| ALINCO AFR3026AK（ルームランナー） | 62×128cm | 72×138cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
-| WalkingPad S1（ランニングパッド） | 51.8×144.5cm | 約62×155cm以上 | ALINCO EXM1700、BARWING 専用マット、Horizon YHZM0007 |
-| BARWING BW-SRM16M（ルームランナー。寸法はAmazonの記載） | 65×138cm | 75×148cm以上 | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 |
-| Horizon T101（ルームランナー） | 84×181cm | 94×191cm以上 | 単体で収まるものなし（ジョイントマットを組み合わせる） |
+| STEADY ST102（バイク） | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか | 52×94cm以上 | 42×84cm |
+| ALINCO AFBX4123（バイク） | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか | 56×101cm以上 | 46×91cm |
+| ALINCO AFB5219（バイク） | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか | 60×104cm以上 | 50×94cm |
+| STEADY ST128（スピンバイク） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 63×122cm以上 | 53×112cm |
+| ALINCO AFW5025AC（ウォーキングマシン） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 58×132cm以上 | 48×122cm |
+| BARWING BW-WKM01（ランニングパッド） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 約66×131cm以上 | 55.2×121cm |
+| ALINCO AFR3026AK（ルームランナー） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 72×138cm以上 | 62×128cm |
+| STEADY ST152（ルームランナー） | ALINCO EXP150・EXM1700、Horizon YHZM0007 | 82×136cm以上 | 72×126cm |
+| WalkingPad S1（ランニングパッド） | ALINCO EXM1700、BARWING 専用マット、Horizon YHZM0007 | 約62×155cm以上 | 51.8×144.5cm |
+| BARWING BW-SRM16M（ルームランナー。寸法はAmazonの記載） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 75×148cm以上 | 65×138cm |
+| Horizon T101（ルームランナー） | 単体で収まるものなし（ジョイントマットを組み合わせる） | 94×191cm以上 | 84×181cm |
 
 Horizon T101 のように大型の機種では、幅90cmのシート型では左右の余裕が足りません。60cm角のジョイントマットなら、横2枚×縦4枚（120×240cm、8枚）で覆えます。6枚セットなら2セット必要になる計算です。
 
