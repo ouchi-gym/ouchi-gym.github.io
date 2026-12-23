@@ -328,7 +328,7 @@ A. dBの公表値は空気を伝わる音の目安で、シートの動きや足
 
 1. 置き場所の長さを測り、全長に前後の余裕を足した長さが取れる機種に絞る
 2. 収納方法を決める。縦置きなら天井・棚までの高さ、折りたたみなら収納時の寸法が公表されているかを確認する
-3. 夜間に使うならマグネット式（ALINCO [FA3300A](amazon:B0CTQC244C)・[MERACH Q1S](amazon:B09RJ3J6TY)・[MR-R02](amazon:B0F18F2SPL)・DAIKO [DK-7107A](amazon:B07BG5T3HS)）を軸にする
+3. 夜間に使うならマグネット式（ALINCO [FA3300A](amazon:B0CTQC244C)・[MERACH Q1S](amazon:B09RJ3J6TY)・MR-R02・DAIKO DK-7107A）を軸にする
 4. 電源の条件（コンセント・乾電池・自己発電）と、最大使用者体重が家族に合うかを確かめ、本体の長さに合うマットを同時に選ぶ
 
 マットの選び方は[マンションでの防音・防振マットの選び方](/articles/mansion-soundproof-mat-guide/)、床の小さいマシンから始めたい場合は[フィットネスバイクおすすめ比較](/articles/fitness-bike-load-noise-comparison/)もあわせてご覧ください。
