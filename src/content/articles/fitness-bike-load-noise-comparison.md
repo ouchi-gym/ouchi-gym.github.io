@@ -325,8 +325,8 @@ A. 必須ではありませんが、床のへこみや傷を防ぎ、振動を�
 マンションでフィットネスバイクを選ぶときは、次の順で絞り込むと迷いにくくなります。
 
 1. 負荷方式はマグネット式を軸にする（ファン式は音と風が出るため、夜間に使うなら避ける）
-2. 片付けるなら折りたたみ式（STEADY ST102・ALINCO AFBX4123）、置きっぱなしなら据え置き式（ALINCO AFB4024・AFB5219）
-3. 負荷を細かく変えたいならスピンバイク（STEADY ST128）、座って漕ぎたいならリカンベント（MERACH S08）
+2. 片付けるなら折りたたみ式（STEADY [ST102](amazon:B08FZTLQG3)・ALINCO [AFBX4123](amazon:B0C42YH4JT)）、置きっぱなしなら据え置き式（ALINCO [AFB4024](amazon:B0D25MT3DM)・[AFB5219](amazon:B07LG7J96X)）
+3. 負荷を細かく変えたいならスピンバイク（STEADY [ST128](amazon:B09GV3T19Q)）、座って漕ぎたいならリカンベント（[MERACH S08](amazon:B0BYJVPY9R)）
 4. 適応身長と最大使用者体重が家族全員に合うかを確かめ、防振マットを同時に選ぶ
 
 マットの選び方は[マンションでの防音・防振マットの選び方](/articles/mansion-soundproof-mat-guide/)、走る運動をしたい場合は[ルームランナーおすすめ比較](/articles/treadmill-mansion-comparison/)もあわせてご覧ください。

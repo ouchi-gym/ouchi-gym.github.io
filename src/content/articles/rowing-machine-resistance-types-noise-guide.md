@@ -296,7 +296,7 @@ A. 建物の構造や管理規約、使う時間帯によって変わります�
 3. 置き場所の長さと、収納方法（縦置き・折りたたみ）を測って絞り込む
 4. 防振マットを本体と同時に選ぶ
 
-価格を抑えたマグネット式の16段階なら MERACH Q1S、電源を使いたくないなら MERACH MR-R02、負荷の刻みを細かくしたいなら ALINCO FA3300A、折りたたみ式でマグネット式のみのものがよければ DAIKO DK-7107A が候補です。収納サイズを軸にした比較は[ローイングマシンおすすめ比較](/articles/rowing-machine-mansion-comparison/)にまとめています。
+価格を抑えたマグネット式の16段階なら [MERACH Q1S](amazon:B09RJ3J6TY)、電源を使いたくないなら MERACH [MR-R02](amazon:B0F18F2SPL)、負荷の刻みを細かくしたいなら ALINCO [FA3300A](amazon:B0CTQC244C)、折りたたみ式でマグネット式のみのものがよければ DAIKO [DK-7107A](amazon:B07BG5T3HS) が候補です。収納サイズを軸にした比較は[ローイングマシンおすすめ比較](/articles/rowing-machine-mansion-comparison/)にまとめています。
 
 ※ALINCO の FA3300A の数値は、販売ページの記載です。メーカー公式サイトの製品一覧では、同じ型番を確認できませんでした（2026年12月20日）。
 
