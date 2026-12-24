@@ -91,6 +91,10 @@ chart:
       value: 0.79
       display: "約0.79㎡"
       highlight: false
+    - label: "STEADY ST152"
+      value: 0.91
+      display: "約0.91㎡"
+      highlight: false
     - label: "BARWING BW-SRM16M"
       value: 0.90
       display: "約0.90㎡"
