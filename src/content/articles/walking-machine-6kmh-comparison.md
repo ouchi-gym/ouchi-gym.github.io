@@ -3,7 +3,7 @@ title: ウォーキングマシンおすすめ比較｜最高時速6kmの歩行�
 slug: walking-machine-6kmh-comparison
 description: 最高時速6kmの歩行用ウォーキングマシン5機種と、最高10km/hの1機種を、ベルトの長さ・速度の下限・連続使用時間・稼働音の公表値・設置面積・消費電力で比較。ハンドルの有無や折りたたみ、低速から使えるかまで、マンションで使う前提で絞り込めます。
 date: 2026-12-02
-updated: 2026-12-24
+updated: 2026-12-25
 priceCheckedOn: "2026年12月2日"
 category: treadmill
 type: comparison
@@ -113,8 +113,8 @@ flow:
     r_afw5025: { result: "ALINCO AFW5025AC", product: 1, text: "厚さ13cm・約17.5kgのハンドルなし。連続使用30分・使用体重制限90kgの条件を確認してください。体重が90kgを超える方は使えません（アルインコ公式）。" }
     r_afw4925: { result: "ALINCO AFW4925W", product: 3, text: "速度の下限0.6km/h・ロングハンドル。商品ページの記載に食い違いがあるため、購入前に仕様の再確認を。使用体重制限は100kg・連続30分です。" }
     r_af3716: { result: "ALINCO AF3716JK", product: 2, text: "消費電力130W、0.8〜6.0km/h。本体37kgなので搬入と設置場所の確認が先です。使用制限体重は90kg・連続30分です。体重が90kgを超える方は使えません（アルインコ公式）。" }
-    r_vir: { result: "アイリスプラザ VIR-005TK", product: 6, text: "2万円前後で折りたたみ時の厚さ約9.5cm。連続使用時間と消費電力は商品ページに見当たりません。耐荷重は約100kgと約90kgの2通りの記載があります。" }
-    r_z1: { result: "WalkingPad Z1", product: 4, text: "最大使用者体重110kg・走行面121×40cm。稼働音の記載は65dBです。" }
+    r_vir: { result: "アイリスプラザ VIR-005TK", product: 6, text: "2万円前後で折りたたみ時の厚さ約9.5cm。連続使用時間と消費電力は商品ページに見当たりません。耐荷重は約100kgと約90kgの2通りの記載があります。低いほうで考え、90kgを超える方は販売元に確認してください。" }
+    r_z1: { result: "WalkingPad Z1", product: 4, text: "最大使用者体重110kg・走行面121×40cm。稼働音の記載は65dBです。110kgを超える方は使えません。" }
     r_s1: { result: "WalkingPad S1", product: 5, text: "折りたたみ時は 82.5×51.8×13.6cm。最大使用者体重は100kgです。" }
   note: "※質問は記事の「まとめ」の順に沿っています。置き場所の寸法を測ってから最終確認してください。"
 ---
