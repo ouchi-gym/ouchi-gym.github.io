@@ -115,7 +115,7 @@ flow:
     q4: { q: "本体の全長が140cmを超える？（全長＋10cmが150cmを超える）", yes: r_long, no: r_exp }
     r_steady: { result: "STEADY ST137-76", product: 1, text: "115×76cm・厚さ約6mm。長さ115cmなのでルームランナーには足りません。" }
     r_exp: { result: "ALINCO EXP150", product: 3, text: "幅90×奥行150cm・厚さ9mm。全長140cmを超える機種には足りません。" }
-    r_long: { result: "ALINCO EXM1700 / BARWING 専用マット", product: [4, 2], text: "長さ170cm（EXM1700）・190cm（BARWING）。BARWINGは厚さ5mmと薄めです。全長＋10cmがマットの長さに収まるかを確認してください。全長160cmを超えるならBARWING（本体の幅75cmまで）です。" }
+    r_long: { result: "ALINCO EXM1700 / BARWING 専用マット", product: [4, 2], text: "長さ170cm（EXM1700）・190cm（BARWING）。BARWINGは厚さ5mmと薄めです。全長＋10cmがマットの長さに収まるかを確認してください。全長160cmを超えるならBARWING（本体の幅70cmまで）です。" }
     r_joint: { result: "ジョイントマットを組み合わせる", product: 6, text: "まず、T101の説明書が案内するメーカー純正の専用マット YHZM0007（200×90cm）を確かめ、脚がすべて乗るかを確認してください。幅90cmのシート型では左右の余裕が足りません。60cm角なら横2枚×縦4枚（8枚）で覆えます。6枚入りのセットは2セット必要です。型番が特定しにくいため、検索結果でサイズ（60cm角）と厚さ、価格を確認してください。" }
   note: "※必要なサイズの目安は、本体の幅・奥行きに前後左右5cm以上を足した大きさです。下の早見表もあわせて確認してください。"
 ---
