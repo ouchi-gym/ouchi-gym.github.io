@@ -3,7 +3,7 @@ title: ルームランナーおすすめ比較｜マンションで使える静�
 slug: treadmill-mansion-comparison
 description: マンション向けのルームランナー7機種は、使用時の床面積が約0.59〜1.52㎡。ALINCO AFR3026AKは62×128cm、たたむと64×51cm。重さ、速度、公表の騒音値も比較。
 date: 2026-12-01
-updated: 2026-12-24
+updated: 2026-12-25
 priceCheckedOn: "2026年11月30日"
 category: treadmill
 type: comparison
@@ -127,7 +127,7 @@ flow:
     r_afw: { result: "ALINCO AFW5025AC", product: 2, text: "厚さ約13cmで、7機種で最も設置面積が小さい。使用体重制限90kg・連続30分に注意。体重が90kgを超える方は使えません（アルインコ公式）。" }
     r_run: { result: "BARWING BW-SRM16M / Horizon T101", product: [5, 7], text: "どちらも最高16km/h。BW-SRM16Mは33kg、T101は82kgで、搬入経路と床の確認が先です。最大使用者体重はBW-SRM16Mが110kg（登録情報の表は150kgなので低いほうで考える）、T101が124kgです。T101は確認時点でAmazonの在庫表示が取れなかったため、リンクは検索結果です（価格は商品ページで確認）。" }
     r_afr: { result: "ALINCO AFR3026AK", product: 4, text: "消費電力320W・折りたたみ時約0.33㎡まで公表。最高10km/hなので速いペースには足りません。使用体重制限は100kgです。" }
-    r_12: { result: "BARWING BW-WKM01 / STEADY ST152", product: [1, 3], text: "どちらも最高12km/hで、ハンドルの有無を切り替えられるタイプです。ST152は、アームを倒したフラットフォームでは最大6km/hです。最大使用者体重はBW-WKM01が150kg（登録情報）、ST152が110kgです。" }
+    r_12: { result: "BARWING BW-WKM01 / STEADY ST152", product: [1, 3], text: "どちらも最高12km/hで、ハンドルの有無を切り替えられるタイプです。ST152は、アームを倒したフラットフォームでは最大6km/hです。最大使用者体重はBW-WKM01が150kg（登録情報。メーカーの案内は見つからず、100kgを超える方は販売元に確認）、ST152が110kgです。" }
   note: "※質問は記事の「まとめ」の絞り込み順に沿っています。置き場所の寸法を測ってから最終確認してください。"
 ---
 
@@ -197,7 +197,7 @@ flow:
 | 機種 | 使用時サイズ（幅×奥行き） | 設置面積 | 折りたたみ時 | 本体重量 | 最大使用者体重 |
 |---|---|---|---|---|---|
 | ALINCO AFW5025AC | 48×122cm | 約0.59㎡ | 折りたたみなし（厚さ13cm） | 17.5kg | 90kg |
-| BARWING BW-WKM01 | 55.2×121cm | 約0.67㎡ | 寸法の公表なし | 20kg | 150kg（登録情報） |
+| BARWING BW-WKM01 | 55.2×121cm | 約0.67㎡ | 寸法の公表なし | 20kg | 150kg（登録情報。メーカーの案内なし） |
 | WalkingPad S1 | 51.8×144.5cm | 約0.75㎡ | 51.8×82.5cm・厚さ13.6cm（約0.43㎡） | 25kg | 100kg |
 | ALINCO AFR3026AK | 62×128cm | 約0.79㎡ | 64×51cm・高さ124cm（約0.33㎡） | 27.5kg | 100kg |
 | BARWING BW-SRM16M | 65×138cm | 約0.90㎡ | 寸法の公表なし | 33kg | 説明文110kg／表150kg |
