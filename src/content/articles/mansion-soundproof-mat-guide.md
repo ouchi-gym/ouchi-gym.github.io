@@ -3,7 +3,7 @@ title: マンションでの防音・防振マットの選び方｜下の階へ�
 slug: mansion-soundproof-mat-guide
 description: マットの厚さは、バイクの傷防止なら5〜6mm、振動を和らげるなら9〜10mmが目安。ルームランナーには9mm以上＋重ね敷き。大きさは本体の前後左右に5cm以上足します。
 date: 2026-12-01
-updated: 2026-12-25
+updated: 2026-12-28
 priceCheckedOn: "2026年11月30日"
 category: setup-noise
 type: guide
@@ -197,7 +197,7 @@ flow:
 | ALINCO AFB5219（バイク） | STEADY ST137-76、ALINCO EXP150、EXM1700 ほか | 60×104cm以上 | 50×94cm |
 | STEADY ST128（スピンバイク） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 63×122cm以上 | 53×112cm |
 | ALINCO AFW5025AC（ウォーキングマシン） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 58×132cm以上 | 48×122cm |
-| BARWING BW-WKM01（ランニングパッド） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 約66×131cm以上 | 55.2×121cm |
+| BARWING BW-WKM01（ランニングパッド） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 約60×125cm以上 | 49.5×114.5cm（メーカーの表の値） |
 | ALINCO AFR3026AK（ルームランナー） | ALINCO EXP150・EXM1700、BARWING 専用マット、Horizon YHZM0007 | 72×138cm以上 | 62×128cm |
 | STEADY ST152（ルームランナー） | ALINCO EXP150・EXM1700、Horizon YHZM0007 | 82×136cm以上 | 72×126cm |
 | WalkingPad S1（ランニングパッド） | ALINCO EXM1700、BARWING 専用マット、Horizon YHZM0007 | 約62×155cm以上 | 51.8×144.5cm |
